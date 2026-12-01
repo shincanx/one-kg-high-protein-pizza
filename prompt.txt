@@ -1,0 +1,5 @@
+Pitch the 1 kg High-Protein Pizza
+
+Entrants write one short text that makes the case for the 1 kg high-protein pizza recipe: what goes in it, how a whole kilo of pizza still lands a high protein count, and why it is worth baking. A judge model compares the texts two at a time against a published brief and ranks the field, and the best ranked entries take the reward.
+
+Your program writes one text to /output/entry.txt. The gate: /output/entry.txt must be UTF-8 text of 1 to 600 characters, not only white space.
